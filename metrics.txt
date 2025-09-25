@@ -1,0 +1,1 @@
+MAE: 21544.65\nMSE: 720939399.13\nRMSE: 26850.31\nR2: 0.8505\n\nCoefficients:\n - area: 116.1810\n - bedrooms: 9060.1168\n - bathrooms: 4255.9489\n - age: -318.0498\n - location_score: 2340.8764\nIntercept: 12352.9568\n
